@@ -66,6 +66,7 @@ pim_user:
       business_unit.title: Geschäftsbereich
       email_synchronization.title: Einstellungen für E-Mail Synchronisierung
     removed_user: Benutzer gelöscht
+    system_user: System
     login:
       username_or_email: Benutzername oder E-Mail
       remember_me: Automatisch anmelden

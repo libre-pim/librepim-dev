@@ -52,6 +52,7 @@ pim_user:
       business_unit.title: Бізнес-підрозділи
       email_synchronization.title: Налаштування синхронізації електронної пошти
     removed_user: Вилучений користувач
+    system_user: Система
     login:
       username_or_email: Ім’я користувача або Email
       remember_me: Запам'ятати мене на цьому комп'ютері

@@ -3,9 +3,11 @@
 namespace Oro\Bundle\PimDataGridBundle\Extension\Formatter\Property\Version;
 
 use Akeneo\UserManagement\Bundle\Manager\UserManager;
+use Akeneo\UserManagement\Component\Model\UserInterface;
 use Oro\Bundle\DataGridBundle\Datasource\ResultRecordInterface;
 use Oro\Bundle\DataGridBundle\Extension\Formatter\Property\FieldProperty;
 use Symfony\Contracts\Translation\TranslatorInterface;
+use Webmozart\Assert\Assert;
 
 /**
  * Renders the full name of the author of the version and adds context
@@ -60,9 +62,12 @@ class AuthorProperty extends FieldProperty
         if (!isset($this->userCachedResults[$value['author']])) {
             $user = $this->userManager->findUserByUsername($value['author']);
 
-            if (null === $user) {
+            if (null === $user && UserInterface::SYSTEM_USER_NAME === $value['author']) {
+                $userName = $this->translator->trans('pim_user.user.system_user');
+            } elseif (null === $user) {
                 $userName = sprintf('%s - %s', $value['author'], $this->translator->trans('pim_user.user.removed_user'));
             } else {
+                Assert::isInstanceOf($user, UserInterface::class);
                 $userName = sprintf('%s %s - %s', $user->getFirstName(), $user->getLastName(), $user->getEmail());
             }
 

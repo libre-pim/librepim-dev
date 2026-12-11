@@ -63,6 +63,7 @@ pim_user:
       business_unit.title: Affärsenheter
       email_synchronization.title: Inställningar för synkronisering av e-post
     removed_user: Raderad användare
+    system_user: System
     login:
       username_or_email: Användarnamn eller e-post
       remember_me: Kom ihåg mig på den här datorn

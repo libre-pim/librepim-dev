@@ -3,6 +3,7 @@
 namespace spec\Oro\Bundle\PimDataGridBundle\Extension\Formatter\Property\Version;
 
 use Oro\Bundle\DataGridBundle\Datasource\ResultRecordInterface;
+use Oro\Bundle\DataGridBundle\Extension\Formatter\Property\PropertyConfiguration;
 use PhpSpec\ObjectBehavior;
 use Akeneo\UserManagement\Bundle\Manager\UserManager;
 use Akeneo\UserManagement\Component\Model\User;
@@ -36,6 +37,17 @@ class AuthorPropertySpec extends ObjectBehavior
         $translator->trans('pim_user.user.removed_user')->willReturn('Removed user');
 
         $this->getValue($record)->shouldReturn(' - Removed user');
+    }
+
+    function it_prepares_the_system_author_value($userManager, ResultRecordInterface $record, TranslatorInterface $translator)
+    {
+        $this->init(PropertyConfiguration::create(['name' => 'author']));
+        $record->getValue('author')->willReturn('system');
+        $record->getValue('context')->willReturn(null);
+        $userManager->findUserByUsername('system')->shouldBeCalled()->willReturn(null);
+        $translator->trans('pim_user.user.system_user')->willReturn('System');
+
+        $this->getValue($record)->shouldReturn('System');
     }
 
     function it_prepares_an_author_value_with_context($userManager, ResultRecordInterface $record, User $user)

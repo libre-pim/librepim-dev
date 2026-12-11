@@ -52,6 +52,7 @@ pim_user:
       business_unit.title: Mga yunit ng negosyo
       email_synchronization.title: Sinkronisasyon ng email settings
     removed_user: Tanggalin ang gumagamit
+    system_user: Sistema
     login:
       username_or_email: Pangalan ginamit o email
       remember_me: Tandaan mo ako sa kompyuter na ito
