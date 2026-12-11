@@ -29,7 +29,7 @@ class UpdateTotalFieldsLimitCommand extends Command
         GetTotalFieldsLimit $getTotalFieldsLimit,
         $hosts,
         array $indexesToUpdate,
-        private string $searchEngine = 'opensearch'
+        private string $searchEngine = SearchEngineClientBuilderFactory::ENGINE_ELASTICSEARCH
     ) {
         parent::__construct();
 

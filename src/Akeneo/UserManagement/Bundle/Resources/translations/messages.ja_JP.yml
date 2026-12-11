@@ -66,6 +66,7 @@ pim_user:
       business_unit.title: 部署
       email_synchronization.title: メール同期設定
     removed_user: 削除済みのユーザー
+    system_user: システム
     login:
       username_or_email: ユーザー名またはEmail
       remember_me: ログイン状態を維持する

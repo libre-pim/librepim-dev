@@ -8,11 +8,11 @@ use Akeneo\Tool\Bundle\ElasticsearchBundle\Domain\Model\ElasticsearchProjection;
 use Akeneo\Tool\Bundle\ElasticsearchBundle\Exception\IndexationException;
 use Akeneo\Tool\Bundle\ElasticsearchBundle\Exception\MissingIdentifierException;
 use Akeneo\Tool\Bundle\ElasticsearchBundle\IndexConfiguration\Loader;
-use Elastic\Elasticsearch\ClientInterface as NativeClient;
 use Elastic\Elasticsearch\ClientBuilder;
+use Elastic\Elasticsearch\ClientInterface as NativeClient;
 use Elastic\Elasticsearch\Exception\ClientResponseException;
-use OpenSearch\Common\Exceptions\BadRequest400Exception;
 use Elastic\Elasticsearch\Response\Elasticsearch as ElasticsearchResponse;
+use OpenSearch\Common\Exceptions\BadRequest400Exception;
 use Ramsey\Uuid\Uuid;
 
 /**

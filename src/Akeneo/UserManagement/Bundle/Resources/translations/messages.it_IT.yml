@@ -66,6 +66,7 @@ pim_user:
       business_unit.title: Business Unit
       email_synchronization.title: Impostazioni per la sincronizzazione email
     removed_user: Utente rimosso
+    system_user: Sistema
     login:
       username_or_email: Nome utente o Email
       remember_me: Ricordami su questo computer

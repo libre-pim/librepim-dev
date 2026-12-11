@@ -1,13 +1,13 @@
 import React from 'react';
 import styled from 'styled-components';
-import { Button, CheckIcon, getColor, Helper } from 'akeneo-design-system';
+import {Button, CheckIcon, getColor, Helper} from 'akeneo-design-system';
+import {useTranslate} from '@akeneo-pim-community/shared';
+import {useCheckStorageConnection} from '../../hooks';
+import {RemoteStorage} from '../../models';
 
 const AnyButton = Button as any;
 const AnyCheckIcon = CheckIcon as any;
 const AnyHelper = Helper as any;
-import { useTranslate } from '@akeneo-pim-community/shared';
-import { useCheckStorageConnection } from '../../hooks';
-import { RemoteStorage } from '../../models';
 
 const Form = styled.div`
   display: flex;
@@ -27,7 +27,7 @@ type CheckStorageConnectionProps = {
   storage: RemoteStorage;
 };
 
-const CheckStorageConnection = ({ jobInstanceCode, storage }: CheckStorageConnectionProps) => {
+const CheckStorageConnection = ({jobInstanceCode, storage}: CheckStorageConnectionProps) => {
   const translate = useTranslate();
   const [isValid, canCheckConnection, checkReliability] = useCheckStorageConnection(jobInstanceCode, storage);
 
@@ -48,4 +48,4 @@ const CheckStorageConnection = ({ jobInstanceCode, storage }: CheckStorageConnec
   );
 };
 
-export { CheckStorageConnection };
+export {CheckStorageConnection};

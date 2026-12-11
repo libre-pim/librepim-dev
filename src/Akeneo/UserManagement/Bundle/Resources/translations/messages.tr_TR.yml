@@ -52,6 +52,7 @@ pim_user:
       business_unit.title: Departmanlar
       email_synchronization.title: E-posta senkronizasyon ayarları
     removed_user: Silinmiş Kullanıcı
+    system_user: Sistem
     login:
       username_or_email: Kullanıcı adı veya Email
       remember_me: Bu bilgisayarı hatırla

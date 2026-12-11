@@ -66,6 +66,7 @@ pim_user:
       business_unit.title: 비즈니스 단위
       email_synchronization.title: 이메일 동기화 설정
     removed_user: 제거된 사용자
+    system_user: 시스템
     login:
       username_or_email: 사용자 이름 또는 이메일
       remember_me: 이 컴퓨터에 사용자 이름 및 암호 저장

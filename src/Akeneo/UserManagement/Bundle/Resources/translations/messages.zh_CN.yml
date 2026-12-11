@@ -66,6 +66,7 @@ pim_user:
       business_unit.title: 业务单元
       email_synchronization.title: 电子邮件同步设置
     removed_user: 已移除用户
+    system_user: 系统
     login:
       username_or_email: 用户名或电子邮件
       remember_me: 在这台计算机上记住我

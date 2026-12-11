@@ -56,6 +56,7 @@ pim_user:
       business_unit.title: 業務單位
       email_synchronization.title: 郵件同步設定
     removed_user: 已移除的用戶
+    system_user: 系統
     login:
       username_or_email: 用戶名或電子郵件
       remember_me: 在這台電腦上記住我
