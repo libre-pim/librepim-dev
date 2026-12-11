@@ -48,7 +48,8 @@ class CleanCommand extends Command
 
         $this
             ->setDescription('Clean expired tokens')
-            ->setHelp(<<<EOT
+            ->setHelp(
+                <<<EOT
 The <info>%command.name%</info> command will remove expired OAuth2 tokens.
 
   <info>php %command.full_name%</info>
