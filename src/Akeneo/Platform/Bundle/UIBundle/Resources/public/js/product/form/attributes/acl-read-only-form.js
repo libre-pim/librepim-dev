@@ -32,8 +32,7 @@ define(['jquery', 'underscore', 'pim/form', 'pim/security-context'], function ($
      * @param {Object} event
      */
     addFieldExtension: function (event) {
-      var editAclResourceId =
-        (this.config && this.config.editAclResourceId) || 'pim_enrich_product_edit_attributes';
+      var editAclResourceId = (this.config && this.config.editAclResourceId) || 'pim_enrich_product_edit_attributes';
 
       if (event && event.field && typeof event.field.setEditable === 'function') {
         if (!SecurityContext.isGranted(editAclResourceId)) {
