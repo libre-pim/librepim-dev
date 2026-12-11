@@ -1,7 +1,7 @@
 import {renderHookWithProviders} from '../tests/utils';
 import {useSessionStorageState} from './useSessionStorageState';
 
-const mockStorage = {};
+const mockStorage: {[key: string]: string} = {};
 const setItemMock = jest.fn((key: string, value: string) => {
   mockStorage[key] = value;
 });

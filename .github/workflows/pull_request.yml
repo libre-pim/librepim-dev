@@ -98,5 +98,10 @@ jobs:
       - name: Lint
         run: yarn lint
 
+      - name: Build front packages
+        run: yarn packages:build
+        env:
+          PUPPETEER_SKIP_CHROMIUM_DOWNLOAD: '1'
+
       - name: Unit tests
         run: yarn unit

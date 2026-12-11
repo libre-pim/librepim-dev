@@ -61,7 +61,7 @@ const googleCloudStorage: GoogleCloudStorage = {
   bucket: 'a_bucket',
 };
 
-const featureFlagCollection = {
+const featureFlagCollection: {[featureFlag: string]: boolean} = {
   import_export_local_storage: false,
   import_export_additional_storage: false,
 };
