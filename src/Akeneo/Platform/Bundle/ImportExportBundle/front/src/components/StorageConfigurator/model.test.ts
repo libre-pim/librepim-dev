@@ -6,7 +6,7 @@ import {AmazonS3StorageConfigurator} from './AmazonS3StorageConfigurator';
 import {GoogleCloudStorageConfigurator} from './GoogleCloudStorageConfigurator';
 import {MicrosoftAzureStorageConfigurator} from './MicrosoftAzureStorageConfigurator';
 
-const featureFlagCollection = {
+const featureFlagCollection: {[featureFlag: string]: boolean} = {
   import_export_local_storage: false,
   import_export_additional_storage: false,
 };

@@ -52,6 +52,7 @@ pim_user:
       business_unit.title: Poslovne jedinice
       email_synchronization.title: Postavke sinkronizacije e-pošte
     removed_user: Uklonjen korisnik
+    system_user: Sustav
     login:
       username_or_email: Korisničko ime ili E-mail
       remember_me: Zapamti me na ovom računalu

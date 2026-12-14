@@ -63,6 +63,7 @@ pim_user:
       business_unit.title: Konsern Enheter
       email_synchronization.title: Innstillinger for e-post-synkronisering
     removed_user: Brukeren ble fjernet
+    system_user: System
     login:
       username_or_email: Brukernavn eller e-post
       remember_me: Husk meg på denne datamaskinen

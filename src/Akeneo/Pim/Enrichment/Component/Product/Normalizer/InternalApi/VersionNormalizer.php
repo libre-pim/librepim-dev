@@ -109,7 +109,9 @@ class VersionNormalizer implements NormalizerInterface, CacheableSupportsMethodI
         if (!isset($this->authorCache[$author])) {
             $user = $this->userManager->findUserByUsername($author);
 
-            if (null === $user) {
+            if (null === $user && UserInterface::SYSTEM_USER_NAME === $author) {
+                $userName = $this->translator->trans('pim_user.user.system_user');
+            } elseif (null === $user) {
                 $userName = sprintf('%s - %s', $author, $this->translator->trans('pim_user.user.removed_user'));
             } else {
                 Assert::isInstanceOf($user, UserInterface::class);

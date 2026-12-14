@@ -18,9 +18,12 @@ const unitConfig = {
   moduleNameMapper: {
     '^require-context$': `${__dirname}/../../../../frontend/webpack/require-context.js`,
     '^module-registry$': `${__dirname}/../../../../public/js/module-registry.js`,
-    'pim/fetcher-registry': '<rootDir>/public/bundles/pimui/js/fetcher/fetcher-registry.js',
-    'pim/router': '<rootDir>/public/bundles/pimui/js/router.js',
-    routing: '<rootDir>/public/bundles/pimui/js/fos-routing-wrapper.js',
+    'pim/fetcher-registry':
+      '<rootDir>/src/Akeneo/Platform/Bundle/UIBundle/Resources/public/js/fetcher/fetcher-registry.js',
+    'pim/router': '<rootDir>/src/Akeneo/Platform/Bundle/UIBundle/Resources/public/js/router.js',
+    routing: '<rootDir>/src/Akeneo/Platform/Bundle/UIBundle/Resources/public/js/fos-routing-wrapper.js',
+    '^pimui/(.*)$': '<rootDir>/src/Akeneo/Platform/Bundle/UIBundle/Resources/public/$1',
+    '^akeneopimstructure/(.*)$': '<rootDir>/src/Akeneo/Pim/Structure/Bundle/Resources/public/$1',
     routes: '<rootDir>/public/js/fos_js_routes.json',
     '^react$': '<rootDir>/node_modules/react',
     '^react-dom$': '<rootDir>/node_modules/react-dom',

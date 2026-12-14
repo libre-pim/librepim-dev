@@ -48,6 +48,7 @@ pim_user:
       business_unit.title: Unități business
       email_synchronization.title: Setări de sincronizare email
     removed_user: Utilizator eliminat
+    system_user: Sistem
     login:
       username_or_email: Nume de utilizator sau E-mail
       remember_me: Ţine-mă minte pe acest computer

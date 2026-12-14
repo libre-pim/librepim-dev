@@ -52,6 +52,7 @@ pim_user:
       business_unit.title: Бизнес-подразделения
       email_synchronization.title: Настройки синхронизации email
     removed_user: Удаленный пользователь
+    system_user: Система
     login:
       username_or_email: Имя пользователя или Email
       remember_me: Запомнить меня на этом компьютере

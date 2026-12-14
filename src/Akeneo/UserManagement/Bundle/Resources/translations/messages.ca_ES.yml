@@ -64,6 +64,7 @@ pim_user:
       business_unit.title: Unitats de negoci
       email_synchronization.title: Configuració de sincronització de correu electrònic
     removed_user: Usuari suprimit
+    system_user: Sistema
     login:
       username_or_email: Usuari o correu electrònic
       remember_me: Recorda'm en aquest ordinador

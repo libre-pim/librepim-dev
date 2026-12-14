@@ -100,14 +100,13 @@ services:
       - 'pim'
 
   object-storage:
-    image: 'minio/minio:RELEASE.2021-09-15T04-54-25Z'
-    entrypoint: '/bin/sh -c "mkdir -p /data/archive /data/catalog /data/jobs /data/category /data/catalogs_mapping && minio server --console-address :9091 /data"'
+    image: 'adobe/s3mock:5.2.3'
     environment:
-      MINIO_ACCESS_KEY: 'AKENEO_OBJECT_STORAGE_ACCESS_KEY'
-      MINIO_SECRET_KEY: 'AKENEO_OBJECT_STORAGE_SECRET_KEY'
+      HTTP_PORT: '9000'
+      COM_ADOBE_TESTING_S3MOCK_STORE_REGION: 'us-west-1'
+      COM_ADOBE_TESTING_S3MOCK_STORE_INITIAL_BUCKETS: 'archive,catalog,jobs,category'
     ports:
       - '${DOCKER_PORT_OBJECT_STORAGE:-9090}:9000'
-      - '${DOCKER_PORT_OBJECT_STORAGE_CONSOLE:-9091}:9091'
     networks:
       - 'pim'
 

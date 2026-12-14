@@ -64,6 +64,7 @@ pim_user:
       business_unit.title: Liiketoimintayksiköt
       email_synchronization.title: Sähköpostin synkronoinnin asetukset
     removed_user: Poistettu käyttäjä
+    system_user: Järjestelmä
     login:
       username_or_email: Käyttäjänimi tai sähköpostiosoite
       remember_me: Muista minut tässä tietokoneessa

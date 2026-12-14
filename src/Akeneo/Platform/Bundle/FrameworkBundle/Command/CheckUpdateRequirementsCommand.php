@@ -3,6 +3,7 @@
 namespace Akeneo\Platform\Bundle\FrameworkBundle\Command;
 
 use Akeneo\Tool\Bundle\ElasticsearchBundle\ClientRegistry;
+use Akeneo\Tool\Bundle\ElasticsearchBundle\SearchEngine\SearchEngineClientBuilderFactory;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Helper\Table;
 use Symfony\Component\Console\Input\InputInterface;
@@ -20,7 +21,7 @@ class CheckUpdateRequirementsCommand extends Command
         private ClientRegistry $clientRegistry,
         $clientBuilder,
         private array $elasticsearchHosts,
-        private string $searchEngine = 'opensearch'
+        private string $searchEngine = SearchEngineClientBuilderFactory::ENGINE_ELASTICSEARCH
     ) {
         parent::__construct();
 

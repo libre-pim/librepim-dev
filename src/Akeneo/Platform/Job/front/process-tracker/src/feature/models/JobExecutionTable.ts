@@ -1,7 +1,7 @@
-import { Translate } from '@akeneo-pim-community/shared';
-import { formatSecondsIntl } from '../tools/intl-duration';
-import { JobStatus } from './JobStatus';
-import { StepExecutionRowTracking } from './StepExecutionRowTracking';
+import {Translate} from '@akeneo-pim-community/shared';
+import {formatSecondsIntl} from '../tools/intl-duration';
+import {JobStatus} from './JobStatus';
+import {StepExecutionRowTracking} from './StepExecutionRowTracking';
 
 type JobExecutionRowTracking = {
   current_step: number;
@@ -32,7 +32,7 @@ const STOPPABLE_STATUS: JobStatus[] = ['STARTING', 'IN_PROGRESS'];
 const jobCanBeStopped = (jobExecutionRow: JobExecutionRow): boolean =>
   jobExecutionRow.is_stoppable && STOPPABLE_STATUS.includes(jobExecutionRow.status);
 
-const JOB_TYPES_WITH_ACL: { [key: string]: string } = {
+const JOB_TYPES_WITH_ACL: {[key: string]: string} = {
   import: 'pim_importexport_import_execution_show',
   export: 'pim_importexport_export_execution_show',
 };
@@ -79,5 +79,5 @@ const getJobExecutionRowTrackingProgressLabel = (translate: Translate, jobExecut
   }
 };
 
-export { jobCanBeStopped, canShowJobExecutionDetail, getJobExecutionRowTrackingProgressLabel };
-export type { JobExecutionTable, JobExecutionRow };
+export {jobCanBeStopped, canShowJobExecutionDetail, getJobExecutionRowTrackingProgressLabel};
+export type {JobExecutionTable, JobExecutionRow};

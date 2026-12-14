@@ -38,6 +38,7 @@ pim_user:
       business_unit.title: Đơn vị kinh doanh
       email_synchronization.title: Thiết đặt đồng bộ thư điện tử
     removed_user: Xóa người dùng
+    system_user: Hệ thống
     login:
       username_or_email: Tên người dùng hoặc Email
       remember_me: Lưu lại trạng thái đăng nhập trên máy tính này

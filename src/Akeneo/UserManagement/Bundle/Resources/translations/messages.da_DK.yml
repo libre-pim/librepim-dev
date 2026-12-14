@@ -63,6 +63,7 @@ pim_user:
       business_unit.title: Afdelinger
       email_synchronization.title: Email synkroniseringsindstillinger
     removed_user: Slet bruger
+    system_user: System
     login:
       username_or_email: Brugernavn eller e-mail
       remember_me: Husk mig på denne computer

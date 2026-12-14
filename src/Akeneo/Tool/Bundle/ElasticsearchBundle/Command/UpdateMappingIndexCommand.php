@@ -33,7 +33,7 @@ class UpdateMappingIndexCommand extends Command
     /** @var array */
     private $hosts;
 
-    public function __construct(ClientRegistry $clientRegistry, $hosts, private string $searchEngine = 'opensearch')
+    public function __construct(ClientRegistry $clientRegistry, $hosts, private string $searchEngine = SearchEngineClientBuilderFactory::ENGINE_ELASTICSEARCH)
     {
         $this->esClientsRegistry = $clientRegistry;
         $this->hosts = is_string($hosts) ? [$hosts] : $hosts;

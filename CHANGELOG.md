@@ -1,3 +1,25 @@
+# 8.3.0 (Unreleased)
+
+## Security
+
+* Resolved all 63 open Composer security advisories across 22 packages (`composer audit` now reports none). Symfony components stay on the 6.4 LTS line:
+  * Symfony components → 6.4.51 / 6.4.52 (serializer, yaml, filesystem, http-kernel, http-foundation, security-http, security-core, routing, validator, mime, config, doctrine-bridge, framework-bundle)
+  * `twig/twig` → 3.31.1
+  * `guzzlehttp/guzzle` → 7.18.0, `guzzlehttp/psr7` → 2.13.7
+  * `phpseclib/phpseclib` → 3.0.59
+  * `dompdf/dompdf` → 3.1.6 (major upgrade from 2.0.8; the PDF builder API is unchanged). The Dompdf 3 font registry `installed-fonts.json` now ships in the PIM fonts directory, so PDF export never writes to `src/` and keeps working on read-only deployments
+  * `lcobucci/jwt` → 5.6.2, `league/flysystem` → 3.36.0, `grpc/grpc` → 1.86.0, `react/http` → 1.12.0
+  * `squizlabs/php_codesniffer` → 3.13.6 (dev)
+
+## Bug fixes
+
+* Fix the PIM failing to boot when `SEARCH_ENGINE` is unset or empty: the container passed `null` to the search engine client factory instead of falling back to Elasticsearch as documented. `SEARCH_ENGINE` now defaults to `elasticsearch` for every service and command that reads it
+* Fix the product history and the history grid showing "system - Removed user" for changes made by the system user; they now show "System" (backport of akeneo/pim-community-dev#20647, extended to the history grid)
+
+## CI / Infrastructure
+
+* Replaced the 2021 MinIO image used for the Behat object storage with `adobe/s3mock:5.2.3`, which creates the buckets at startup (backport of akeneo/pim-community-dev#20660)
+
 # 8.2.0 (2026-07-21)
 
 ## Platform / Component Updates

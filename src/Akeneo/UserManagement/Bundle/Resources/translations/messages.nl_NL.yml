@@ -66,6 +66,7 @@ pim_user:
       business_unit.title: Bedrijfsdivisies
       email_synchronization.title: Synchronisatie-instellingen voor e-mail
     removed_user: Verwijderde gebruiker
+    system_user: Systeem
     login:
       username_or_email: Gebruikersnaam of E-mail
       remember_me: Onthoud mijn gegevens op deze computer

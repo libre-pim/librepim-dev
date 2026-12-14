@@ -131,7 +131,9 @@ const FamilyWidget: FunctionComponent<FamilyWidgetProps> = ({catalogChannel, cat
           Object.entries(averageScoreByFamilies).map(([familyCode, averageScoreRank]: [string, any], index: number) => {
             let family: Family | undefined = undefined;
             if (Object.keys(families).length > 0) {
-              family = Object.values(families).find((family: any) => family.code.toLowerCase() === familyCode.toLowerCase());
+              family = Object.values(families).find(
+                (family: any) => family.code.toLowerCase() === familyCode.toLowerCase()
+              );
             }
             return (
               <Row key={index}>
